@@ -39,6 +39,10 @@ Tests: `.venv/Scripts/python -m pytest` and `npm test`.
 Start at [docs/README.md](docs/README.md): architecture, memory and learning,
 live voice, safety, operations, development, and decision records.
 
+## University use
+
+An academic advisor at Pharos University in Alexandria uses MindPal and recommends it to students. This is an individual recommendation, not an official university endorsement.
+
 ## Reporting an issue
 
 If you find a bug, [open a GitHub issue](https://github.com/M1rw/MindPal/issues/new) with your browser or OS, the steps to reproduce it, and what you expected. Use sample text and leave out journal entries, voice recordings, account details, and API keys. For changes to voice, memory, or safety behavior, start with the relevant docs above and include a regression test when possible.
