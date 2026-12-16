@@ -29,7 +29,7 @@ cachecontrol==0.14.4
     #   -c requirements.lock
     #   firebase-admin
     #   pip-audit
-certifi==2026.6.17
+certifi==2026.10.18
     # via
     #   -c requirements.lock
     #   httpcore
@@ -66,7 +66,7 @@ distro==1.9.0
     # via
     #   -c requirements.lock
     #   google-genai
-dnspython==2.8.0
+dnspython==2.9.2
     # via
     #   -c requirements.lock
     #   email-validator
@@ -78,7 +78,7 @@ fastapi==0.136.3
     # via
     #   -c requirements.lock
     #   mindpal (pyproject.toml)
-filelock==3.29.7
+filelock==4.3.0
     # via cachecontrol
 firebase-admin==7.5.0
     # via
@@ -194,7 +194,7 @@ markdown-it-py==4.2.0
     # via rich
 mdurl==0.1.2
     # via markdown-it-py
-msgpack==1.2.1
+msgpack==1.2.3
     # via
     #   -c requirements.lock
     #   cachecontrol
@@ -232,7 +232,7 @@ protobuf==7.35.1
     #   proto-plus
 py-serializable==2.1.0
     # via cyclonedx-python-lib
-pyasn1==0.6.4
+pyasn1==0.6.5
     # via
     #   -c requirements.lock
     #   pyasn1-modules

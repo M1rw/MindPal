@@ -14,7 +14,7 @@ attrs==26.1.0
     # via jsonschema
 cachecontrol==0.14.4
     # via firebase-admin
-certifi==2026.6.17
+certifi==2026.10.18
     # via
     #   httpcore
     #   httpx
@@ -35,7 +35,7 @@ cryptography==50.0.0
     #   pyjwt
 distro==1.9.0
     # via google-genai
-dnspython==2.8.0
+dnspython==2.9.2
     # via email-validator
 email-validator==2.3.0
     # via mindpal (pyproject.toml)
@@ -112,7 +112,7 @@ idna==3.18
     #   email-validator
     #   httpx
     #   requests
-msgpack==1.2.1
+msgpack==1.2.3
     # via cachecontrol
 proto-plus==1.28.1
     # via
@@ -125,7 +125,7 @@ protobuf==7.35.1
     #   googleapis-common-protos
     #   grpcio-status
     #   proto-plus
-pyasn1==0.6.4
+pyasn1==0.6.5
     # via pyasn1-modules
 pyasn1-modules==0.4.2
     # via google-auth
