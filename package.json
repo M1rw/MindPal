@@ -19,7 +19,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "clsx": "^2.1.1",
-    "dompurify": "^3.4.11",
+    "dompurify": "^3.5.2",
     "esbuild": "^0.28.1",
     "firebase": "11.6.1",
     "lucide": "0.468.0",
@@ -40,5 +40,9 @@
   "devDependencies": {
     "playwright": "^1.62.1",
     "selenium-webdriver": "^4.38.0"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.3",
+    "@grpc/grpc-js": "^1.13.7"
   }
 }
